@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Matías Pérez Olivas 👋</h1>
-<p align="center"><b>Data Analyst · Automatización e IA aplicada a negocio</b><br>Santiago, Chile</p>
+<p align="center"><b>Data Analyst · Analytics Engineer</b><br>SQL · Python · TypeScript · AWS Athena · Automatización e integraciones<br>Santiago, Chile</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matias-perez-olivas/"><img src="https://img.shields.io/badge/LinkedIn-matias--perez--olivas-0A66C2?logo=linkedin" alt="LinkedIn"></a>
@@ -8,25 +8,33 @@
 ---
 
 ### Sobre mí
-- 📊 Analista de Datos y Automatización en **Cumplo** (fintech): construí un **agente de IA de prospección** (n8n + APIs de LLM), automatizaciones de correo y WhatsApp (HubSpot, Treble, Apps Script) y un **dashboard web** de métricas comerciales.
+- 📊 **Analista de Datos y Automatización de Marketing en Cumplo** (fintech), may–dic 2026:
+  - Construí desde cero el **dashboard de Marketing** (Next.js, TypeScript, Supabase, AWS Athena) que integra HubSpot y WhatsApp; lo usa el equipo, incluida la CMO.
+  - Automaticé secuencias de correo y WhatsApp de 3 campañas con **14 workflows de n8n** (+12 h/semana ahorradas).
+  - Construí un **monitor en Python + GitHub Actions** que vigila 17 workflows en producción.
+  - Análisis **SQL en Athena** validado contra producción (92% de coincidencia).
 - 🎓 Formación en **Ingeniería en Computación e Informática (UNAB)** y bootcamp **Full Stack Jr. Java** de Generation Chile.
-- 🎯 Busco un rol de **Data Analyst / Analytics Engineer / AI Automation** desde febrero de 2027.
-- 🌱 Ahora aprendo: Power BI, dbt, BigQuery y AWS (Cloud Practitioner).
+- 🎯 Busco un rol de **Data Analyst / Analytics Engineer**, con disponibilidad inmediata (enero 2027).
+- 🌱 Ahora aprendo: dbt, BigQuery, Power BI y AWS (Cloud Practitioner).
 
 ### Stack
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![AWS Athena](https://img.shields.io/badge/AWS_Athena-232F3E?logo=amazonwebservices&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot_API-FF7A59?logo=hubspot&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ### Proyectos destacados
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [404 Service: backend](https://github.com/Mbatiass/404service-backend) | API REST de e-commerce de servicios (bootcamp, equipo de 4; mi rol: backend y QA) | Java 21 · Spring Boot · JPA · MySQL · Docker |
-| _Próximamente_ | Dashboard del mercado laboral tech en Chile | Python · Power BI / Looker Studio |
-| _Próximamente_ | Agente de prospección con IA (open source, datos ficticios) | n8n · LLM APIs |
+| _Próximamente_ | Dashboard del mercado laboral tech en Chile | Python · SQL · Power BI / Looker Studio |
+| _Próximamente_ | Validador de leads con LLM (datos ficticios) | Python · FastAPI · API de Claude |
+
+<sub>Los proyectos de Cumplo son privados; aquí publico versiones propias con datos ficticios.</sub>

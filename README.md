@@ -33,8 +33,8 @@
 ### Proyectos destacados
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [job-radar-cl](https://github.com/Mbatiass/job-radar-cl) | Busca, prioriza y hace seguimiento de ofertas tech en Chile: reglas + embeddings multilingües locales, evaluación con decisiones reales y reporte de mercado | Python · fastembed (embeddings) · NumPy · openpyxl · GitHub Actions |
 | [404 Service: backend](https://github.com/Mbatiass/404service-backend) | API REST de e-commerce de servicios (bootcamp, equipo de 4; mi rol: backend y QA) | Java 21 · Spring Boot · JPA · MySQL · Docker |
-| _Próximamente_ | Dashboard del mercado laboral tech en Chile | Python · SQL · Power BI / Looker Studio |
 | _Próximamente_ | Validador de leads con LLM (datos ficticios) | Python · FastAPI · API de Claude |
 
 <sub>Los proyectos de Cumplo son privados; aquí publico versiones propias con datos ficticios.</sub>

@@ -2,8 +2,8 @@
 <p align="center"><b>Data Analyst · Analytics Engineer</b><br>SQL · Python · TypeScript · AWS Athena · Automatización e integraciones<br>Santiago, Chile</p>
 
 <p align="center">
-  <a href="https://mbatiass.github.io"><img src="https://img.shields.io/badge/Portafolio-mbatiass.github.io-00C2A8" alt="Portafolio"></a>
-  <a href="https://www.linkedin.com/in/matias-perez-olivas/"><img src="https://img.shields.io/badge/LinkedIn-matias--perez--olivas-0A66C2?logo=linkedin" alt="LinkedIn"></a>
+  <a href="https://mbatiass.github.io"><b>Ver mi portafolio</b></a> ·
+  <a href="https://www.linkedin.com/in/matias-perez-olivas/"><b>LinkedIn</b></a>
 </p>
 
 ---

@@ -2,6 +2,7 @@
 <p align="center"><b>Data Analyst · Analytics Engineer</b><br>SQL · Python · TypeScript · AWS Athena · Automatización e integraciones<br>Santiago, Chile</p>
 
 <p align="center">
+  <a href="https://mbatiass.github.io"><img src="https://img.shields.io/badge/Portafolio-mbatiass.github.io-00C2A8" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/matias-perez-olivas/"><img src="https://img.shields.io/badge/LinkedIn-matias--perez--olivas-0A66C2?logo=linkedin" alt="LinkedIn"></a>
 </p>
 
@@ -33,6 +34,7 @@
 ### Proyectos destacados
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [Portafolio interactivo](https://mbatiass.github.io) | Mis proyectos con datos reales de ofertas tech: consola SQL en el navegador y visualizaciones interactivas ([código](https://github.com/Mbatiass/Mbatiass.github.io)) | JavaScript · SQL (sql.js) · HTML/CSS |
 | [job-radar-cl](https://github.com/Mbatiass/job-radar-cl) | Busca, prioriza y hace seguimiento de ofertas tech en Chile: reglas + embeddings multilingües locales, evaluación con decisiones reales y reporte de mercado | Python · fastembed (embeddings) · NumPy · openpyxl · GitHub Actions |
 | [404 Service: backend](https://github.com/Mbatiass/404service-backend) | API REST de e-commerce de servicios (bootcamp, equipo de 4; mi rol: backend y QA) | Java 21 · Spring Boot · JPA · MySQL · Docker |
 | _Próximamente_ | Validador de leads con LLM (datos ficticios) | Python · FastAPI · API de Claude |
